@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "GP",
+  "name": "Guadeloupe"
+ },
+ "at": "2026-12-07T19:50:37Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 18970,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12695,
+   "bytes": 899779,
+   "south": 15.2974,
+   "north": 16.262
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 6275,
+   "bytes": 440180,
+   "south": 16.2619,
+   "north": 16.8033
+  }
+ ],
+ "bytes": 1339959,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 1243,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 1243,
+    "bytes": 86768,
+    "south": 15.8451,
+    "north": 16.5143
+   }
+  ],
+  "bytes": 86768,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-gp",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 1222
+}
