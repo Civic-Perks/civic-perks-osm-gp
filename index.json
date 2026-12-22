@@ -4,44 +4,53 @@
   "iso": "GP",
   "name": "Guadeloupe"
  },
- "at": "2026-12-07T19:50:37Z",
+ "at": "2026-12-22T10:12:24Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 18970,
+ "count": 18971,
  "parts": [
   {
    "file": "places/part-0001.json",
    "count": 12695,
-   "bytes": 899779,
+   "bytes": 899759,
    "south": 15.2974,
    "north": 16.262
   },
   {
    "file": "places/part-0002.json",
-   "count": 6275,
-   "bytes": 440180,
+   "count": 6276,
+   "bytes": 440263,
    "south": 16.2619,
    "north": 16.8033
   }
  ],
- "bytes": 1339959,
+ "bytes": 1340022,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 1243,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 1243,
-    "bytes": 86768,
+    "bytes": 86766,
     "south": 15.8451,
     "north": 16.5143
    }
   ],
-  "bytes": 86768,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 86766
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:12:24Z",
+  "count": 1376,
+  "routes": 98,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-gp",
  "repositoryOf": 1,
